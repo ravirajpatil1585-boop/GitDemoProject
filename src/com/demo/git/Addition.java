@@ -17,6 +17,9 @@ public class Addition {
 		System.out.println("Enter Second number");
 		int b =sc.nextInt();
 		
+		int c=a*b;
+		System.out.println("Multiplication = " + c);
+		
 		int result = a+b;
 		
 		System.out.println("Addition :" +result);
