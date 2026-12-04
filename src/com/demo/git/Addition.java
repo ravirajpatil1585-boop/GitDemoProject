@@ -20,6 +20,9 @@ public class Addition {
 		int c=a*b;
 		System.out.println("Multiplication = " + c);
 		
+		System.out.println("Enter new number");
+		int x=sc.nextInt();
+		
 		int result = a+b;
 		
 		System.out.println("Addition :" +result);
